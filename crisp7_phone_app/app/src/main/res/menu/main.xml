@@ -1,0 +1,4 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/m_reload" android:title="Reload" android:showAsAction="never" />
+    <item android:id="@+id/m_addr" android:title="Change address" android:showAsAction="never" />
+</menu>
